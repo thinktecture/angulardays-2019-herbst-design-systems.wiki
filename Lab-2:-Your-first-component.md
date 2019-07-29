@@ -5,10 +5,10 @@ We are now ready to create our first component. Let’s start with an easy one, 
 - [x] On your console, run:
 
 ```sh
-ng g design-systems:story-component button
+ng g @ngx-storybook/schematics:c button
 ```
 
-Hint: This command creates a new Angular module, component and stories file for the `button` component.
+This command creates a new Angular module, component and stories file for the `button` component. Hint: `ng g` can be used as a shorthand for `ng generate`, 
 
 # Self-check
 
