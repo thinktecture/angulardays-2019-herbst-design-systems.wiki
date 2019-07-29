@@ -8,7 +8,7 @@ If you have run the `ng serve` command in the last lab, stop the development ser
 npx -p @storybook/cli@5.1.9 sb init --use-npm
 ```
 
-After the installation has completed, change line 4 in the `.storybook/config.js` file in your project folder.
+After the installation has completed, please open the `.storybook/config.js` file. Remove the `/stories` part from the path in line 4:
 
 ```diff
 import { configure } from '@storybook/angular';
