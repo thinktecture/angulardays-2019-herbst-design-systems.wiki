@@ -2,13 +2,14 @@ Next, we are adding Storybook to our Angular project. Storybook automatically de
 
 # Lab
 
-If you have run the `ng serve` command in the last lab, stop the development service again by pressing <kbd>Ctrl</kbd>+<kbd>C</kbd>. Make sure you are in the project folder. Then run:
+- [x] If you have run the `ng serve` command in the last lab, stop the development service again by pressing <kbd>Ctrl</kbd>+<kbd>C</kbd>.
+- [x] Make sure you are in the project folder. Then run:
 
 ```sh
 npx -p @storybook/cli@5.1.9 sb init --use-npm
 ```
 
-After the installation has completed, please open the `.storybook/config.js` file. Remove the `/stories` part from the path in line 4:
+- [x] After the installation has completed, please open the `.storybook/config.js` file. Remove the `/stories` part from the path in line 4:
 
 ```diff
 import { configure } from '@storybook/angular';
