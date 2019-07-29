@@ -13,6 +13,7 @@ ng new design-systems --routing=false --style=scss
 
 You can check if the installation has worked by running:
 ```sh
-npm start
+ng serve --open
 ```
 
+[[lab-0-solution.png]]
