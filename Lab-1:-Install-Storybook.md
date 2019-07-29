@@ -6,7 +6,7 @@ Next, we are adding Storybook to our Angular project. Storybook automatically de
 - [x] Make sure you are in the project folder. Then run:
 
 ```sh
-npx -p @storybook/cli@5.1.9 sb init --use-npm
+sb init --use-npm
 ```
 
 - [x] After the installation has completed, please open the `.storybook/config.js` file. Remove the `/stories` part from the path in line 4:
