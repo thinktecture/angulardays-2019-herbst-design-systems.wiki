@@ -6,7 +6,7 @@ First of all, we need a new Angular project.
 
 ```sh
 npm i @angular/cli@8.1.2
-ng new design-systems --routing=false --style=scss
+ng new design-systems --routing=false --style=scss --skip-git
 ```
 
 - [x] Open the `design-systems` folder your favorite IDE (WebStorm, Visual Studio Code, …).
