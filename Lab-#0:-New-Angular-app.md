@@ -1,4 +1,8 @@
-First of all, we need a new Angular project. On your console, please run:
+First of all, we need a new Angular project.
+
+# Lab
+
+On your console, please run:
 
 ```sh
 npm i @angular/cli@8.1.2
