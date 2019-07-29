@@ -8,14 +8,31 @@ If you have run the `ng serve` command in the last lab, stop the development ser
 npx -p @storybook/cli@5.1.9 sb init --use-npm
 ```
 
+After the installation has completed, change line 4 in the `.storybook/config.js` file in your project folder.
+
+```diff
+import { configure } from '@storybook/angular';
+
+// automatically import all files ending in *.stories.ts
+- const req = require.context('../src/stories', true, /\.stories\.ts$/);
++ const req = require.context('../src', true, /\.stories\.ts$/);
+function loadStories() {
+  req.keys().forEach(filename => req(filename));
+}
+
+configure(loadStories, module);
+```
+
+This change allows us to place stories in all subfolders of your Angular project later on, and not only in the `stories` folder.
+
 # Self-check
 
-After the installation has completed, run the following command:
+Next, run the following command:
 
 ```sh
 npm run storybook
 ```
 
-Your browser should open automatically and show the Storybook dev environment:
+Your browser should open automatically and show the Storybook dev environment with some default stories:
 
 [[lab-1-solution.png]]
