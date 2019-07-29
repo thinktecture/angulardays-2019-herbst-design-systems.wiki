@@ -16,6 +16,6 @@ After the installation has completed, run the following command:
 npm run storybook
 ```
 
-Your browser should open automatically and show the Storybook application:
+Your browser should open automatically and show the Storybook dev environment:
 
 [[lab-1-solution.png]]
