@@ -7,24 +7,8 @@ Next, we are adding Storybook to our Angular project. Storybook automatically de
 
 ```sh
 sb init --use-npm
+ng add @ngx-storybook/schematics
 ```
-
-- [x] After the installation has completed, please open the `.storybook/config.js` file. Remove the `/stories` part from the path in line 4:
-
-```diff
-import { configure } from '@storybook/angular';
-
-// automatically import all files ending in *.stories.ts
-- const req = require.context('../src/stories', true, /\.stories\.ts$/);
-+ const req = require.context('../src', true, /\.stories\.ts$/);
-function loadStories() {
-  req.keys().forEach(filename => req(filename));
-}
-
-configure(loadStories, module);
-```
-
-This change allows us to place stories in all subfolders of your Angular project later on, and not only in the `stories` folder.
 
 # Self-check
 
