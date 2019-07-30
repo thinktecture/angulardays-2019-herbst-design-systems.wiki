@@ -1,1 +1,1 @@
-Welcome to the angulardays-2019-herbst-design-systems wiki!
+In this wiki, you can find our labs for this workshop. Please select a lab from the sidebar on the right.
