@@ -2,7 +2,7 @@ Next, we are adding Storybook to our Angular project. Storybook automatically de
 
 # Lab
 
-- [x] If you have run the `ng serve` command in the last lab, stop the development service again by pressing <kbd>Ctrl</kbd>+<kbd>C</kbd>.
+- [x] If you have run the `ng serve` command in the last lab, stop the development service again by pressing <kbd>Ctrl</kbd>+<kbd>C</kbd> (you might have to confirm canceling the command).
 - [x] Make sure you are in the project folder. Then run:
 
 ```sh
