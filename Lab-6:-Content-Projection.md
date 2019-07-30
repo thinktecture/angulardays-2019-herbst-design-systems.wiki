@@ -21,7 +21,6 @@ import {Component, Input, OnInit} from '@angular/core';
   styleUrls: ['./form-group.component.css']
 })
 export class FormGroupComponent implements OnInit {
-+  @Input() columns = 2;
 +  @Input() heading: string;
 
   constructor() { }
@@ -29,6 +28,25 @@ export class FormGroupComponent implements OnInit {
   ngOnInit() {
   }
 
+}
+```
+
+Also, we will need a way to build the correct string for the CSS grid columns in our HTML template from a numerical input value. For this, the code above needs to be extended to include the following lines:
+
+```diff
+export class FormGroupComponent {
++  private columnAmount = 2;
+
+  @Input() heading: string;
+
++  @Input()
++  public set columns(columns: number) {
++    this.columnAmount = columns;
++  }
+
++  public get columnsTemplate(): string {
++    return `repeat(${this.columnAmount}, 1fr)`;
++  }
 }
 ```
 
@@ -56,8 +74,8 @@ class FormGroupContainerComponent {}
   selector: 'app-form-group-container',
 +  template: `
 +    <app-form-group [columns]="columns" [heading]="heading">
-+      <app-input></app-input>
-+      <app-input></app-input>
++        <app-input [label]="'Username'"></app-input>
++        <app-input [label]="'Password'" [type]="'password'"></app-input>
 +    </app-form-group>
 +  `
 })
