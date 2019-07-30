@@ -126,6 +126,37 @@ storiesOf('Components | FormGroup', module)
   }));
 ```
 
+- [x] add styles for the heading
+
+At last, the styles for the heading need to be added. Just like before, we will take those styles from Figma and alter them ever so slightly. Here's the code from Figma, that needs to go into `legend`-selector in `form-group.component.scss`:
+
+```css
+font-family: SF Pro Display;
+font-style: normal;
+font-weight: 600;
+font-size: 18px;
+line-height: 21px;
+
+color: #000000;
+```
+
+To create some whitespace, a `margin-bottom` of `24px` is added, and the `font-family` is changed to reflect all OS's:
+
+```css
+legend {
+-  font-family: SF Pro Display;
++  font-family: "SF Pro Display", Helvetica, Arial, sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 21px;
+
+  color: #000000;
+
++  margin-bottom: 24px;
+}
+```
+
 ## Self-check
 
 - [x] the `FormGroupComponent` should be visible and the knobs `Columns` and `Heading` should be accessible.
