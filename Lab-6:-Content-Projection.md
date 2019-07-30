@@ -107,3 +107,7 @@ storiesOf('Components | FormGroup', module)
 +    }
   }));
 ```
+
+## Self-check
+
+- [x] the `FormGroupComponent` should be visible and the knobs `Columns` and `Heading` should be accessible.
