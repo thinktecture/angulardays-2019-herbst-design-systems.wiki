@@ -2,7 +2,13 @@ Now that we have created our first component, we want to make it accessible for 
 
 ## Labs
 
-First of all, we need to register the `knobs` addon with Storybook.
+First of all, we need to install the addon and then register the `knobs` addon with Storybook.
+
+- [x] in your favorite shell, type the following:
+
+```sh
+npm i --save-dev @storybook/addon-knobs
+```
 
 - [x] in your IDE, open the file `.storybook/addons.js` and add the following line:
 
