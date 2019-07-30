@@ -14,7 +14,7 @@ In the component library, you will find an overview of all the Pages and Frames 
 
 For this example, the positioning (attributes position, left, top, bottom, right) of the component isn't relevant, as we will take care of the layouting in another component. So we take all the CSS of the second block, and copy it into a `button`-selector inside `button.component.scss`.
 
-_If you want to take a shortcut, we've provided a complete solution [at the end of this lab](#solution)_
+_Hint: If you want to take a shortcut, we've provided a complete solution [at the end of this lab](#solution)_
 
 Once Storybook has updated, your button should now have a styling, just like in the Figma component library. However, we are still missing the styling for the label. 
 
