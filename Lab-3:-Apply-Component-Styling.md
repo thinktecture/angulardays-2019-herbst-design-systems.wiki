@@ -27,23 +27,8 @@ Once Storybook has updated, your button should now have a styling, just like in 
 You can now either select the label directly in the left pane, or, if you're good with pointing devices, <kbd>Cmd</kbd>-click it. The respective CSS should then appear in the right pane. Copy this to your SCSS file, as well. Also, since not everybody is using macOS, we need to alter the `font-family` value slightly, to represent other OS's as well:
 
 ```diff
-button {
-  background: #0085FC;
-  border: 1px solid #0357A3;
-  box-sizing: border-box;
-  box-shadow: inset 0px 2px 0px rgba(202, 230, 255, 0.15);
-  border-radius: 5px;
-
 -  font-family: SF Pro Display;
 +  font-family: "SF Pro Display", Helvetica, Arial, sans-serif;
-  font-style: normal;
-  font-weight: 600;
-  font-size: 13px;
-  line-height: 16px;
-  display: flex;
-  align-items: center;
-  text-align: center;
-}
 ```
 
 [[lab-3-label-storybook.png]]
