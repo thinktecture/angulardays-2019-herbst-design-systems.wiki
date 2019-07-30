@@ -10,6 +10,43 @@ ng g @ngx-storybook/schematics:c button
 
 This command creates a new Angular module, component and stories file for the `button` component. Hint: `ng g` can be used as a shorthand for `ng generate`, 
 
+In our newly generated `button.component.ts`, we now want to add the following line, to add the `label` property:
+
+```diff
+import {Component, Input, OnInit} from '@angular/core';
+
+@Component({
+  selector: 'app-button',
+  templateUrl: './button.component.html',
+  styleUrls: ['./button.component.css']
+})
+export class ButtonComponent implements OnInit {
++  @Input() public label: string;
+
+  constructor() { }
+
+  ngOnInit() {
+  }
+
+}
+```
+
+To test if this property is accessible in Storybook, add the following code to your `button.stories.ts` file:
+
+```diff
+import {storiesOf} from '@storybook/angular';
+import {ButtonComponent} from './button.component';
+
+storiesOf('Components | Button', module)
+  .add('Default', () => ({
+    component: ButtonComponent,
++    props: {
++      label: 'Submit'
++    }
+  }));
+```
+
 # Self-check
 
 - [x] In Storybook, you should now see an additional story `Component | Button`.
+- [x] In Storybook, the button component should display the label `Submit`
