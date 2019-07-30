@@ -12,7 +12,7 @@ This will create a new module for our component and all the scaffolding, just li
 
 - [x] add input bindings in `form-group.component.ts`
 
-```ts
+```diff
 import {Component, Input, OnInit} from '@angular/core';
 
 @Component({
@@ -51,7 +51,7 @@ class FormGroupContainerComponent {}
 ```
 
 - [x] add a template for the container component to host actual component
-```ts
+```diff
 @Component({
   selector: 'app-form-group-container',
 +  template: `
@@ -68,12 +68,12 @@ class FormGroupContainerComponent {}
 
 First, import the `moduleMetadata` decorator in your stories file:
 
-```ts
+```diff
 -import {storiesOf} from '@storybook/angular';
 +import {moduleMetadata, storiesOf} from '@storybook/angular';
 ```
 
-```ts
+```diff
 storiesOf('Components | FormGroup', module)
 +  .addDecorator(moduleMetadata({
 +    imports: [FormGroupModule, InputModule]
@@ -93,7 +93,7 @@ First, import the necessary functions for knobs, like in Lab 4:
 import {withKnobs, number, text} from '@storybook/addon-knobs';
 ```
 
-```ts
+```diff
 storiesOf('Components | FormGroup', module)
   .addDecorator(moduleMetadata({
     imports: [FormGroupModule, InputModule]
