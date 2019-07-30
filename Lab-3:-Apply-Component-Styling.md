@@ -4,9 +4,9 @@ Now that we have our first component in place and made it function, we will want
 
 - [x] Open the [Figma component library](http://bit.ly/ng-ds-figma). 
 
-In the component library, you will find an overview of all the Pages and Frames in the left panel. By <kbd>Cmd</kbd>-clicking the button component in the current Artboard, the component will be selected and highlighted in the Frames section. In the right pane, you will now be able to see the CSS for this component, as well.
-
 [[lab-3-figma-overview.png]]
+
+In the component library, you will find an overview of all the Pages and Frames in the left panel. By <kbd>Cmd</kbd>-clicking the button component in the current Artboard, the component will be selected and highlighted in the Frames section. In the right pane, you will now be able to see the CSS for this component, as well.
 
 - [x] Select the rectangle of the button component and copy the CSS to `button.component.scss`
 
@@ -47,6 +47,8 @@ button {
 ```
 
 [[lab-3-label-storybook.png]]
+
+- [x] Measure the spacing for the label and add it to your CSS file
 
 Finally, we need to add a bit of padding to the button, to position the label correctly. We can get these measurements by keeping the label-element selected, and hovering over the rectangle from the last step. Add the visible values to the end of your CSS file.
 
