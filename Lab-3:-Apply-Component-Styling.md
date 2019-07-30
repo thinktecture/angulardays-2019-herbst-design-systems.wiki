@@ -60,7 +60,7 @@ Hint: If you want to see an element's respective spacing to another element, you
 
 ## Self-check
 
-<details id="solution">
+<details name="solution">
 <summary>Solution</summary>
 <div>
 
