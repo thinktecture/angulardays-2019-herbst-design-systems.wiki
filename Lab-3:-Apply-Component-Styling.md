@@ -10,17 +10,43 @@ In the component library, you will find an overview of all the Pages and Frames 
 
 - [x] Select the rectangle of the button component and copy the CSS to `button.component.scss`
 
-For this example, the positioning of the component isn't relevant, as we will take care of the layouting in another component. So we take all the CSS of the second block, and copy it into a `button`-selector inside `button.component.scss`.
+[[lab-3-background.png]]
+
+For this example, the positioning (attributes position, left, top, bottom, right) of the component isn't relevant, as we will take care of the layouting in another component. So we take all the CSS of the second block, and copy it into a `button`-selector inside `button.component.scss`.
+
+_If you want to take a shortcut, we've provided a complete solution [at the end of this lab](#solution)_
 
 Once Storybook has updated, your button should now have a styling, just like in the Figma component library. However, we are still missing the styling for the label. 
 
-[[lab-3-background.png]]
+[[lab-3-background-storybook.png]]
 
 - [x] Select the label of the button component and copy the CSS to `button.component.scss`
 
-You can now either select the label directly in the left pane, or, if you're good with pointing devices, <kbd>Cmd</kbd>-click it. The respective CSS should then appear in the right pane. Copy this to your SCSS file, as well.
-
 [[lab-3-label.png]]
+
+You can now either select the label directly in the left pane, or, if you're good with pointing devices, <kbd>Cmd</kbd>-click it. The respective CSS should then appear in the right pane. Copy this to your SCSS file, as well. Also, since not everybody is using macOS, we need to alter the `font-family` value slightly, to represent other OS's as well:
+
+```diff
+button {
+  background: #0085FC;
+  border: 1px solid #0357A3;
+  box-sizing: border-box;
+  box-shadow: inset 0px 2px 0px rgba(202, 230, 255, 0.15);
+  border-radius: 5px;
+
+-  font-family: SF Pro Display;
++  font-family: "SF Pro Display", Helvetica, Arial, sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 16px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+```
+
+[[lab-3-label-storybook.png]]
 
 Finally, we need to add a bit of padding to the button, to position the label correctly. We can get these measurements by keeping the label-element selected, and hovering over the rectangle from the last step. Add the visible values to the end of your CSS file.
 
@@ -28,9 +54,11 @@ Finally, we need to add a bit of padding to the button, to position the label co
 
 Hint: If you want to see an element's respective spacing to another element, you can always select it and hover over other elements while pressing <kbd>Alt</kbd>. Figma will show you rulers indicating the amount of pixels to hovered element's border. 
 
+[[lab-3-measurements-storybook.png]]
+
 ## Self-check
 
-<details>
+<details id="solution">
 <summary>Solution</summary>
 <div>
 
