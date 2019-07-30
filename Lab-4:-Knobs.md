@@ -55,4 +55,4 @@ storiesOf('Forms | Button', module)
 
 - [x] in Storybook, you should now be able to access the `Knobs`-Tab in the addon panel. If the addon panel does not show up for you, press <kbd>A</kbd> while inside Storybook.
 
-- *TODO*: Screenshot
+[[lab-4-button-w-knob.png]]
