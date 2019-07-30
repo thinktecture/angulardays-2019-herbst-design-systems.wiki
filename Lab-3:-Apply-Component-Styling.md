@@ -2,16 +2,63 @@ Now that we have our first component in place and made it function, we will want
 
 ## Lab
 
-Open the [Figma component library](http://bit.ly/ng-ds-figma). In the component library, you will find an overview of all the Pages and Frames in the left panel. By <kbd>Cmd</kbd>-clicking a component in the current Artboard, the component will be selected and highlighted in the Frames section. In the right pane, you will now be able to see the CSS for this components, as well.
+- [x] Open the [Figma component library](http://bit.ly/ng-ds-figma). 
+
+In the component library, you will find an overview of all the Pages and Frames in the left panel. By <kbd>Cmd</kbd>-clicking the button component in the current Artboard, the component will be selected and highlighted in the Frames section. In the right pane, you will now be able to see the CSS for this component, as well.
+
+[[lab-3-figma-overview.png]]
+
+- [x] Select the rectangle of the button component and copy the CSS to `button.component.scss`
+
+For this example, the positioning of the component isn't relevant, as we will take care of the layouting in another component. So we take all the CSS of the second block, and copy it into a `button`-selector inside `button.component.scss`.
+
+Once Storybook has updated, your button should now have a styling, just like in the Figma component library. However, we are still missing the styling for the label. 
+
+[[lab-3-background.png]]
+
+- [x] Select the label of the button component and copy the CSS to `button.component.scss`
+
+You can now either select the label directly in the left pane, or, if you're good with pointing devices, <kbd>Cmd</kbd>-click it. The respective CSS should then appear in the right pane. Copy this to your SCSS file, as well.
+
+[[lab-3-label.png]]
+
+Finally, we need to add a bit of padding to the button, to position the label correctly. We can get these measurements by keeping the label-element selected, and hovering over the rectangle from the last step. Add the visible values to the end of your CSS file.
+
+[[lab-3-measurements.png]]
+
+Hint: If you want to see an element's respective spacing to another element, you can always select it and hover over other elements while pressing <kbd>Alt</kbd>. Figma will show you rulers indicating the amount of pixels to hovered element's border. 
 
 ## Self-check
 
 <details>
-<summary>Lösung</summary>
+<summary>Solution</summary>
 <div>
 
+`button.component.scss`
 ```css
-button { color: red; }
+button {
+  background: #0085FC;
+
+  height: 40px;
+
+  border: 1px solid #0357A3;
+  box-sizing: border-box;
+  box-shadow: inset 0px 2px 0px rgba(202, 230, 255, 0.15);
+  border-radius: 5px;
+
+  font-family: "SF Pro Display", Helvetica, Arial, sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 16px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+
+  color: #FFFFFF;
+
+  padding: 11px 16px;
+}
 ```
 
 </div>
