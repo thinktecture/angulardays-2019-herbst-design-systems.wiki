@@ -64,3 +64,5 @@ storiesOf('Forms | Button', module)
 - [x] in Storybook, you should now be able to access the `Knobs`-Tab in the addon panel. If the addon panel does not show up for you, press <kbd>A</kbd> while inside Storybook.
 
 [[lab-4-button-w-knob.png]]
+
+_Hint: if you got lost, you can always check out the corresponding branch for the lab. need the solution, you can reset it by typing executing `git reset --hard origin/lab-1`_
