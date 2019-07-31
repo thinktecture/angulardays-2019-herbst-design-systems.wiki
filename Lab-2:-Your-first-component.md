@@ -12,7 +12,7 @@ ng g @ngx-storybook/schematics:c button
 
 This command creates a new Angular module, component and stories file for the `button` component. Hint: `ng g` can be used as a shorthand for `ng generate`, 
 
-In our newly generated `button.component.ts`, we now want to add the following line, to add the `label` property:
+In our newly generated `src/app/button/button.component.ts`, we now want to add the following line, to add the `label` property:
 
 ```diff
 import {Component, Input, OnInit} from '@angular/core';
@@ -33,7 +33,7 @@ export class ButtonComponent implements OnInit {
 }
 ```
 
-To test if this property is accessible in Storybook, add the following code to your `button.stories.ts` file:
+To test if this property is accessible in Storybook, add the following code to your `src/app/button/button.stories.ts` file:
 
 ```diff
 import {storiesOf} from '@storybook/angular';
