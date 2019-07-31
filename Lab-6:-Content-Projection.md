@@ -54,7 +54,7 @@ storiesOf('Components | FormGroup', module)
 
 In Storybook, you should now see an unstyled legend-element with the test binding.
 
-[[lab-6-form-group-legend.png]]
+[[lab-6-legend.png]]
 
 - [x] add a grid container for the projected content
 
