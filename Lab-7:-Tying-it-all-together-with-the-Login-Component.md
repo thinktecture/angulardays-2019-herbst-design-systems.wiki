@@ -24,3 +24,5 @@ ng g @ngx-storybook/schematics:c login
 
 - [x] the login component should be visible in Storybook
 - [x] the mock call should log a message in the addon panel
+
+_Hint: if you got lost, you can always check out the corresponding branch for the lab. need the solution, you can reset it by typing executing `git reset --hard origin/lab-7`_
