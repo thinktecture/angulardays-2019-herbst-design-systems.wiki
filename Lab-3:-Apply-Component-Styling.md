@@ -10,7 +10,7 @@ Now that we have our first component in place and made it function, we will want
 
 In the component library, you will find an overview of all the Pages and Frames in the left panel. By <kbd>⌘</kbd>/<kbd>Ctrl</kbd>-clicking the button component in the current Artboard, the component will be selected and highlighted in the Frames section. In the right pane, you will now be able to see the CSS for this component, as well.
 
-- [x] Select the rectangle of the button component and copy the CSS to `button.component.scss`
+- [x] Select the rectangle of the button component and copy the CSS to `src/app/button/button.component.scss`
 
 [[lab-3-background.png]]
 
@@ -22,7 +22,7 @@ Once Storybook has updated, your button should now have a styling, just like in 
 
 [[lab-3-background-storybook.png]]
 
-- [x] Select the label of the button component and copy the CSS to `button.component.scss`
+- [x] Select the label of the button component and copy the CSS to `src/app/button/button.component.scss`
 
 [[lab-3-label.png]]
 
