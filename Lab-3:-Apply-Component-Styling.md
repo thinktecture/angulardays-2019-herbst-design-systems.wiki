@@ -8,7 +8,7 @@ Now that we have our first component in place and made it function, we will want
 
 [[lab-3-figma-overview.png]]
 
-In the component library, you will find an overview of all the Pages and Frames in the left panel. By <kbd>⌘/Ctrl</kbd>-clicking the button component in the current Artboard, the component will be selected and highlighted in the Frames section. In the right pane, you will now be able to see the CSS for this component, as well.
+In the component library, you will find an overview of all the Pages and Frames in the left panel. By <kbd>⌘</kbd>/<kbd>Ctrl</kbd>-clicking the button component in the current Artboard, the component will be selected and highlighted in the Frames section. In the right pane, you will now be able to see the CSS for this component, as well.
 
 - [x] Select the rectangle of the button component and copy the CSS to `button.component.scss`
 
@@ -26,7 +26,7 @@ Once Storybook has updated, your button should now have a styling, just like in 
 
 [[lab-3-label.png]]
 
-You can now either select the label directly in the left pane, or, if you're good with pointing devices, <kbd>⌘/Ctrl</kbd>-click it. The respective CSS should then appear in the right pane. Copy this to your SCSS file, as well. Also, since not everybody is using macOS, we need to alter the `font-family` value slightly, to represent other OS's as well:
+You can now either select the label directly in the left pane, or, if you're good with pointing devices, <kbd>⌘</kbd>/<kbd>Ctrl</kbd>-click it. The respective CSS should then appear in the right pane. Copy this to your SCSS file, as well. Also, since not everybody is using macOS, we need to alter the `font-family` value slightly, to represent other OS's as well:
 
 ```diff
 -  font-family: SF Pro Display;
@@ -45,13 +45,23 @@ Hint: If you want to see an element's respective spacing to another element, you
 
 [[lab-3-measurements-storybook.png]]
 
+- [x] Adjust global CSS
+
+Finally, let’s prepare some global styles for the labs that are going to follow. Please add the following styles to the file `src/styles.scss`:
+
+```scss
+* { box-sizing: border-box; }
+
+app-login, app-form-group { display: block; }
+```
+
 ## Self-check
 
 <details name="solution">
-<summary>Solution</summary>
+<summary>Solution Component CSS</summary>
 <div>
 
-`button.component.scss`
+`src/app/button/button.component.scss`
 ```css
 button {
   background: #0085FC;
@@ -76,6 +86,20 @@ button {
 
   padding: 11px 16px;
 }
+```
+
+</div>
+</details>
+
+<details>
+<summary>Solution Global CSS</summary>
+<div>
+
+`src/styles.scss`
+```css
+* { box-sizing: border-box; }
+
+app-login, app-form-group { display: block; }
 ```
 
 </div>
