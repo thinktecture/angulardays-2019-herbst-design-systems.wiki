@@ -158,6 +158,21 @@ legend {
 }
 ```
 
+For the grid, we will need to write our own styles. Luckily for us, this is pretty straight-forward. Simply tell the `.form-group` that it should be a grid, and specify a value for the row- and column-gap respectively:
+
+```css
+.form-group {
+  display: grid;
+  grid-column-gap: 24px;
+  grid-row-gap: 24px;
+}
+```
+
+In Storybook, you should now see the inputs organized in a grid.
+
+[[lab-6-solution.png]]
+
 ## Self-check
 
 - [x] the `FormGroupComponent` should be visible and the knobs `columns` and `heading` should be accessible.
+- [x] the amount of columns being rendered should change when the knob-value is changed.
