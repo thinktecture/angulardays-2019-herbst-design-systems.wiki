@@ -1,3 +1,5 @@
+_Hint: if you got lost, you can always check out the corresponding branch for the lab._
+
 Now that we have our first component in place and made it function, we will want to apply some styling to it. 
 
 ## Lab
