@@ -1,3 +1,5 @@
+_Hint: if you got lost, you can always check out the corresponding branch for the lab._
+
 Now that we have created our first component, we want to make it accessible for non-developers, as well. This is where the Storybook addon `knobs` comes into play.
 
 ## Labs
