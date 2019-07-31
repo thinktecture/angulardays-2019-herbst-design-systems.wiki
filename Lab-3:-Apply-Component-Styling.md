@@ -97,6 +97,8 @@ button {
 
 `src/styles.scss`
 ```css
+/* You can add global styles to this file, and also import other style files */
+
 * { box-sizing: border-box; }
 
 app-login, app-form-group { display: block; }
