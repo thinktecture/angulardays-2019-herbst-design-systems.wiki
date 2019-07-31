@@ -1,4 +1,4 @@
-_Hint: if you got lost, you can always check out the corresponding branch for the lab. If you have already checked the branch out, you can reset it by typing executing `git reset --hard origin/lab-1`_
+_Hint: if you got lost, you can always check out the corresponding branch for the lab. If you want to start over, you can reset it by typing executing `git reset --hard origin/lab-0`_
 
 Next, we are adding Storybook to our Angular project. Storybook automatically detects the view framework and will update the project accordingly.
 
@@ -23,3 +23,5 @@ npm run storybook
 Your browser should open automatically and show the Storybook dev environment with some default stories:
 
 [[lab-1-solution.png]]
+
+_Hint: if you got lost, you can always check out the corresponding branch for the lab. need the solution, you can reset it by typing executing `git reset --hard origin/lab-1`_
