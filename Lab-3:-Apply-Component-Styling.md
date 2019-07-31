@@ -1,4 +1,4 @@
-_Hint: if you got lost, you can always check out the corresponding branch for the lab. If you have already checked the branch out, you can reset it by typing executing `git reset --hard origin/lab-3`_
+_Hint: if you got lost, you can always check out the corresponding branch for the lab. If you want to start over, you can reset it by typing executing `git reset --hard origin/lab-2`_
 
 Now that we have our first component in place and made it function, we will want to apply some styling to it. 
 
