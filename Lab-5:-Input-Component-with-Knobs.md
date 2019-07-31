@@ -1,4 +1,4 @@
-_Hint: if you got lost, you can always check out the corresponding branch for the lab._
+_Hint: if you got lost, you can always check out the corresponding branch for the lab. If you have already checked the branch out, you can reset it by typing executing `git reset --hard origin/lab-5`_
 
 Next, let’s gain some more practical experience in dealing with components, stories, and knobs.
 
