@@ -10,7 +10,7 @@ We are now ready to create our first component. Let’s start with an easy one, 
 ng g @ngx-storybook/schematics:c button
 ```
 
-This command creates a new Angular module, component and stories file for the `button` component. Hint: `ng g` can be used as a shorthand for `ng generate`, 
+This command creates a new Angular module, component and stories file for the `button` component. Hint: `ng g` is a shorthand for `ng generate`.
 
 In our newly generated `src/app/button/button.component.ts`, we now want to add the following line, to add the `label` property:
 
