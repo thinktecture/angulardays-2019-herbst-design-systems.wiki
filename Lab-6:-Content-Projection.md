@@ -187,3 +187,5 @@ In Storybook, you should now see the inputs organized in a grid.
 
 - [x] the `FormGroupComponent` should be visible and the knobs `columns` and `heading` should be accessible.
 - [x] the amount of columns being rendered should change when the knob value is changed.
+
+_Hint: if you got lost, you can always check out the corresponding branch for the lab. need the solution, you can reset it by typing executing `git reset --hard origin/lab-6`_
