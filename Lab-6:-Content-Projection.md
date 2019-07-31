@@ -67,7 +67,7 @@ First of all, let's add an input binding for the `columns` value:
 
 Then, implement a method to parse a grid columns template from this value. We want the specified amount of columns to take up an equally divided amount of space. The `fr`- or fraction-unit provides a simple and elegant way to solve this problem:
 
-```
+```ts
   public get columnsTemplate(): string {
     return `repeat(${this.columns}, 1fr)`;
   }
