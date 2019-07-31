@@ -1,3 +1,5 @@
+_Hint: if you got lost, you can always check out the corresponding branch for the lab._
+
 Next, we are adding Storybook to our Angular project. Storybook automatically detects the view framework and will update the project accordingly.
 
 # Lab
