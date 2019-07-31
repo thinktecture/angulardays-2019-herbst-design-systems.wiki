@@ -52,3 +52,5 @@ storiesOf('Components | Button', module)
 
 - [x] In Storybook, you should now see an additional story `Component | Button`.
 - [x] In Storybook, the button component should display the label `Submit`
+
+_Hint: if you got lost, you can always check out the corresponding branch for the lab. need the solution, you can reset it by typing executing `git reset --hard origin/lab-2`_
