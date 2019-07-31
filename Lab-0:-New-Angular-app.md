@@ -1,3 +1,5 @@
+_Hint: if you got lost, you can always check out the corresponding branch for the lab._
+
 First of all, we need a new Angular project.
 
 # Lab
