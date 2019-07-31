@@ -1,4 +1,4 @@
-Now that we've seen basic components, styling, and knobs, we are ready to get in the weeds of Storybook. In this lab, we will create a container component that uses `<ng-content>` to project content. The component we will be creating is a form group, whose sole purpose is to layout it's contents.
+Now that we've seen basic components, styling, and knobs, we are ready to use some more advance techniques with Storybook. In this lab, we will create a container component that uses the `<ng-content>` element to project content. The component we will be creating is a form group, whose sole purpose is to layout it's contents.
 
 ## Labs
 
@@ -8,9 +8,11 @@ Now that we've seen basic components, styling, and knobs, we are ready to get in
 ng g @ngx-storybook/schematics:c form-group
 ```
 
-This will create a new module for our component and all the scaffolding, just like before.
+This will create a new module complete with a component and all the scaffolding.
 
-- [x] add input bindings in `form-group.component.ts`
+- [x] add a heading to the form group
+
+We now add input bindings to our newly created component. First, add a binding for `heading`:
 
 ```diff
 import {Component, Input, OnInit} from '@angular/core';
@@ -31,100 +33,99 @@ export class FormGroupComponent implements OnInit {
 }
 ```
 
-Also, we will need a way to build the correct string for the CSS grid columns in our HTML template from a numerical input value. For this, the code above needs to be extended to include the following lines:
-
-```diff
-export class FormGroupComponent {
-+  private columnAmount = 2;
-
-  @Input() heading: string;
-
-+  @Input()
-+  public set columns(columns: number) {
-+    this.columnAmount = columns;
-+  }
-
-+  public get columnsTemplate(): string {
-+    return `repeat(${this.columnAmount}, 1fr)`;
-+  }
-}
-```
-
-- [x] use input bindings in `form-group.component.html`
+This change also needs to be reflected in the template of the component. So let's head over to `form-group.component.html` and add a `legend`-element with the `heading`-property, right at the top of the template:
 
 ```html
 <legend>{{ heading }}</legend>
+```
+
+In order to see if our change works, we are going to add a test for this property, as well. In the file `form-group.stories.ts` add the following lines:
+
+```diff
+storiesOf('Components | FormGroup', module)
+  .add('Default', () => ({
+    component: FormGroupComponent,
++    props: {
++      heading: 'This is a heading'
++    }
+  }));
+
+```
+
+In Storybook, you should now see an unstyled legend-element with the test binding.
+
+[[lab-6-form-group-legend.png]]
+
+- [x] add a grid container for the projected content
+
+To layout the projected, we will add a container element to our component, which creates a CSS grid. Let's start with the input bindings for the component. The component should accept a numerical `columns` value and output a string representing the correct value for the `grid-template-columns` property.
+First of all, let's add an input binding for the `columns` value:
+
+```ts
+  @Input() columns = 2;
+```
+
+Then, implement a method to parse a grid columns template from this value. We want the specified amount of columns to take up an equally divided amount of space. The `fr`- or fraction-unit provides a simple and elegant way to solve this problem:
+
+```
+  public get columnsTemplate(): string {
+    return `repeat(${this.columns}, 1fr)`;
+  }
+```
+
+Now, we will want to reflect this new feature in the template. So let's a bit of HTML:
+
+```html
 <div class="form-group" [ngStyle]="{'grid-template-columns': columnsTemplate}">
   <ng-content></ng-content>
 </div>
 ```
 
-- [x] create a container component in `form-group.stories.ts`
+This bit of code adds a container for our projected content and at the same time adds a style, rendering our grid columns. However, we can't see the changes in Storybook, just yet. Because we provide Storybook with a specific component, projecting content to that same component isn't possible in the same story. However, we're able to solve this problem, by building a helper, or rather container, component. 
+
+- [x] build a container FormGroupContainerComponent in your story
+
+The container component should specify a template containing the form group and some projected content. Let's open the `form-group.stories.ts` file and add a component accordingly:
 
 ```ts
 @Component({
   selector: 'app-form-group-container',
+  template: `
+      <app-form-group [columns]="columns" [heading]="heading">
+        <app-input [label]="'Username'"></app-input>
+        <app-input [label]="'Password'" [type]="'password'"></app-input>
+      </app-form-group>
+  `
 })
 class FormGroupContainerComponent {}
 ```
 
-- [x] add a template for the container component to host actual component
-```diff
-@Component({
-  selector: 'app-form-group-container',
-+  template: `
-+    <app-form-group [columns]="columns" [heading]="heading">
-+        <app-input [label]="'Username'"></app-input>
-+        <app-input [label]="'Password'" [type]="'password'"></app-input>
-+    </app-form-group>
-+  `
-})
-class FormGroupContainerComponent {}
-```
+This will render an Angular component containing the form group, which, in turn, contains two input components. Also, there's the two input bindings that need to be handed over from the container to the actual component. This component is not exported, thus being available only to our story. 
 
-- [x] add decorator for module metadata 
+Lastly, to make the change available in Storybook, this component needs to be hooked up to the story. We are going to use knobs to make the `heading` and `columns` values accessible.
 
-First, import the `moduleMetadata` decorator in your stories file:
-
-```diff
--import {storiesOf} from '@storybook/angular';
-+import {moduleMetadata, storiesOf} from '@storybook/angular';
-```
+_Hint: Don't forget the decorators for knobs and metadata. As we use other components in the template, we need to import their respective modules!_
 
 ```diff
 storiesOf('Components | FormGroup', module)
++  .addDecorator(withKnobs)
 +  .addDecorator(moduleMetadata({
 +    imports: [FormGroupModule, InputModule]
 +  }))
-   .add('Default', () => ({
-    component: FormGroupContainerComponent
-   }));
-```
-
-The container component should now display the form group in Storybook.
-
-- [x] add props and knobs to the story
-
-First, import the necessary functions for knobs, like in Lab 4:
-
-```ts
-import {withKnobs, number, text} from '@storybook/addon-knobs';
-```
-
-```diff
-storiesOf('Components | FormGroup', module)
-  .addDecorator(moduleMetadata({
-    imports: [FormGroupModule, InputModule]
-  }))
-+  .addDecorator(withKnobs)
   .add('Default', () => ({
-    component: FormGroupContainerComponent,
-+    props: {
-+      columns: number('Columns', 1),
-+      heading: text('Heading', 'Form Group'),
-+    }
+-    component: FormGroupComponent,
++    component: FormGroupContainerComponent,
+    props: {
+-      heading: 'This is the heading',
++      heading: text('Heading', 'This is the heading'),
++      columns: number('Columns', 2)
+    }
   }));
 ```
+
+In Storybook, you should now see the form group, complete with a heading and two inputs. 
+
+[[lab-6-form-group-complete-no-styling.png]]
 
 - [x] add styles for the heading
 
@@ -159,4 +160,4 @@ legend {
 
 ## Self-check
 
-- [x] the `FormGroupComponent` should be visible and the knobs `Columns` and `Heading` should be accessible.
+- [x] the `FormGroupComponent` should be visible and the knobs `columns` and `heading` should be accessible.
