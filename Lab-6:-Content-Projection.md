@@ -98,8 +98,8 @@ storiesOf('Components | FormGroup', module)
 -    component: FormGroupComponent,
 +    template: `
 +      <app-form-group [columns]="columns" [heading]="heading">
-+        <app-input [label]="'Username'"></app-input>
-+        <app-input [label]="'Password'" [type]="'password'"></app-input>
++        <app-input label="Username"></app-input>
++        <app-input label="Password" type="password"></app-input>
 +      </app-form-group>
 +    `,
     props: {
