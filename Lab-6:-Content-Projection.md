@@ -1,4 +1,4 @@
-_Hint: if you got lost, you can always check out the corresponding branch for the lab. If you have already checked the branch out, you can reset it by typing executing `git reset --hard origin/lab-6`_
+_Hint: if you got lost, you can always check out the corresponding branch for the lab. If you want to start over, you can reset it by typing executing `git reset --hard origin/lab-5`_
 
 Now that we've seen basic components, styling, and knobs, we are ready to use some more advanced techniques with Storybook. In this lab, we will create a container component that uses the `<ng-content>` element to project content. The component we will be creating is a form group, whose sole purpose is to layout it's contents.
 
