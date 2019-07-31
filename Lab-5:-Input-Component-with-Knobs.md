@@ -66,7 +66,7 @@ input {
 <summary>Solution for TypeScript</summary>
 <div>
 
-`input.component.ts`
+`src/app/input/input.component.ts`
 
 ```html
 <label>{{ label }}</label>
@@ -80,7 +80,7 @@ input {
 <summary>Solution for HTML</summary>
 <div>
 
-`input.component.html` 
+`src/app/input/input.component.html` 
 
 ```html
 <label>{{ label }}</label>
@@ -94,7 +94,7 @@ input {
 <summary>Solution for Story</summary>
 <div>
 
-`input.stories.ts` 
+`src/app/input/input.stories.ts` 
 
 ```ts
 import {withKnobs, text, select} from '@storybook/addon-knobs';
