@@ -1,4 +1,4 @@
-_Hint: if you got lost, you can always check out the corresponding branch for the lab._
+_Hint: if you got lost, you can always check out the corresponding branch for the lab. If you have already checked the branch out, you can reset it by typing executing `git reset --hard origin/lab-1`_
 
 Next, we are adding Storybook to our Angular project. Storybook automatically detects the view framework and will update the project accordingly.
 
