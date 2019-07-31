@@ -14,7 +14,7 @@ This will create a new module complete with a component and all the scaffolding.
 
 - [x] add a heading to the form group
 
-We now add input properties to our newly created component. First, add a binding for `heading`:
+We now add input properties to our newly created component. First, add a property for `heading` in `src/app/form-group/form-group.component.ts`:
 
 ```diff
 import {Component, Input, OnInit} from '@angular/core';
@@ -35,13 +35,13 @@ export class FormGroupComponent implements OnInit {
 }
 ```
 
-This change also needs to be reflected in the template of the component. So let’s head over to `form-group.component.html` and add a `legend` element with the `heading` property, right at the top of the template:
+This change also needs to be reflected in the template of the component. So let’s head over to `src/app/form-group/form-group.component.html` and add a `legend` element with the `heading` property, right at the top of the template:
 
 ```html
 <legend>{{ heading }}</legend>
 ```
 
-In order to see if our change works, we are going to add a test for this property, as well. In the file `form-group.stories.ts` add the following lines:
+In order to see if our change works, we are going to add a test for this property, as well. In the file `src/app/form-group/form-group.stories.ts` add the following lines:
 
 ```diff
 storiesOf('Components | FormGroup', module)
@@ -61,7 +61,7 @@ In Storybook, you should now see an unstyled legend-element with the test bindin
 - [x] add a grid container for the projected content
 
 To layout the projected content, we will add a container element to our component, which creates a CSS grid. Let’s start with the input properties for the component. The component should accept a numerical `columns` value and provide a string representing the correct value for the `grid-template-columns` property.
-First of all, let’s add an input binding for the `columns` value:
+First of all, let’s add an input binding for the `columns` value in `src/app/form-group/form-group.component.ts`:
 
 ```ts
   @Input() columns = 2;
@@ -75,7 +75,7 @@ Then, implement a method to parse a grid columns template from this value. We wa
   }
 ```
 
-Now, we will want to reflect this new feature in the template. So let’s add a bit of HTML to the component’s template:
+Now, we will want to reflect this new feature in the template. So let’s add a bit of HTML to the component’s template in `src/app/form-group/form-group.component.html`:
 
 ```html
 <div class="form-group" [ngStyle]="{'grid-template-columns': columnsTemplate}">
@@ -87,7 +87,7 @@ This bit of code adds a container for our projected content and at the same time
 
 - [x] build a container template in your story
 
-The container template should contain the form group and some projected content. Let's open the `form-group.stories.ts` file, remove the `component` assignment and add the template to the story accordingly.
+The container template should contain the form group and some projected content. Let's open the `src/app/form-group/form-group.stories.ts` file, remove the `component` assignment and add the template to the story accordingly.
 
 _Hint: As we use other components in the template, we need to import their respective modules first._
 
@@ -140,7 +140,7 @@ In Storybook, you should now see the form group, complete with a heading and two
 
 - [x] add styles for the heading
 
-At last, the styles for the heading need to be added. Just like before, we will take those styles from Figma and alter them ever so slightly. Here's the code from Figma, that needs to go into `legend` selector in `form-group.component.scss`:
+At last, the styles for the heading need to be added. Just like before, we will take those styles from Figma and alter them ever so slightly. Here's the code from Figma, that needs to go into `legend` selector in `src/app/form-group/form-group.component.scss`:
 
 ```scss
 font-family: SF Pro Display;
