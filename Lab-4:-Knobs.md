@@ -1,4 +1,4 @@
-_Hint: if you got lost, you can always check out the corresponding branch for the lab. If you have already checked the branch out, you can reset it by typing executing `git reset --hard origin/lab-4`_
+_Hint: if you got lost, you can always check out the corresponding branch for the lab. If you want to start over, you can reset it by typing executing `git reset --hard origin/lab-3`_
 
 Now that we have created our first component, we want to make it accessible for non-developers, as well. This is where the Storybook addon `knobs` comes into play.
 
