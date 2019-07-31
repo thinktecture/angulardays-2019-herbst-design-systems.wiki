@@ -1,3 +1,5 @@
+_Hint: if you got lost, you can always check out the corresponding branch for the lab._
+
 Next, let’s gain some more practical experience in dealing with components, stories, and knobs.
 
 ## Lab
