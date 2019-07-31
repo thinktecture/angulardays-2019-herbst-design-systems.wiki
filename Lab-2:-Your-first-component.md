@@ -1,3 +1,5 @@
+_Hint: if you got lost, you can always check out the corresponding branch for the lab._
+
 We are now ready to create our first component. Let’s start with an easy one, a button component.
 
 # Lab
