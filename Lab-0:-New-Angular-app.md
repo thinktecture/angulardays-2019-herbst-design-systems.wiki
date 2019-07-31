@@ -1,4 +1,4 @@
-_Hint: if you got lost, you can always check out the corresponding branch for the lab. If you have already checked the branch out, you can reset it by typing executing `git reset --hard origin/lab-0`_
+lab-0`_
 
 First of all, we need a new Angular project.
 
@@ -24,3 +24,5 @@ ng serve --open
 Your browser should open automatically and show the following screen:
 
 [[lab-0-solution.png]]
+
+_Hint: if you got lost, you can always check out the corresponding branch for the lab. need the solution, you can reset it by typing executing `git reset --hard origin/lab-0_
