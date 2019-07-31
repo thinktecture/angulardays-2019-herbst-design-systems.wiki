@@ -192,14 +192,9 @@ storiesOf('Components | Login', module)
 
 _Note: You may use the same mock implementation for unit tests._ 
 
-- [x] add addon-actions to the project to get some logging
-
-Bonus exercise for our readers.
-
 ## Self-check
 
 - [x] the login component should be visible in Storybook
-- [x] the login should fail if no username is given or username and password do not match
-- [x] the mock call should log a message in the addon panel
+- [x] the login should fail if no username is given or username and password do not match (check the console in developer tools)
 
 _Hint: if you got lost, you can always check out the corresponding branch for the lab. need the solution, you can reset it by typing executing `git reset --hard origin/lab-7`_
