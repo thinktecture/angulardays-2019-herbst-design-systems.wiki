@@ -62,58 +62,7 @@ input {
 
 ## Self-check
 
-<details>
-<summary>Solution for TypeScript</summary>
-<div>
-
-`src/app/input/input.component.ts`
-
-```html
-<label>{{ label }}</label>
-<input [type]="type" [placeholder]="placeholder">
-```
-
-</div>
-</details>
-
-<details>
-<summary>Solution for HTML</summary>
-<div>
-
-`src/app/input/input.component.html` 
-
-```html
-<label>{{ label }}</label>
-<input [type]="type" [placeholder]="placeholder">
-```
-
-</div>
-</details>
-
-<details>
-<summary>Solution for Story</summary>
-<div>
-
-`src/app/input/input.stories.ts` 
-
-```ts
-import {withKnobs, text, select} from '@storybook/addon-knobs';
-import {storiesOf} from '@storybook/angular';
-import {InputComponent} from './input.component';
-
-storiesOf('Components | Input', module)
-  .addDecorator(withKnobs)
-  .add('Default', () => ({
-    component: InputComponent,
-    props: {
-      label: text('Label', 'My Label'),
-      placeholder: text('Placeholder', 'My Placeholder'),
-      type: select('Type', ['text', 'password'], 'text')
-    }
-  }));
-```
-
-</div>
-</details>
+- [x] the input component should now be visible in Storybook
+- [x] the values for title, placeholder and type are accessible through the knobs panel
 
 _Hint: if you got lost, you can always check out the corresponding branch for the lab. need the solution, you can reset it by typing executing `git reset --hard origin/lab-5`_
