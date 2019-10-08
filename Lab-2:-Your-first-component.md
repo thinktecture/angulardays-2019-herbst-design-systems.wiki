@@ -33,7 +33,7 @@ export class ButtonComponent implements OnInit {
 }
 ```
 
-Next, change the template of the component as follows:
+Next, change the template of the component (`src/app/button/button.component.html`) as follows:
 
 ```diff
 - <p>button works!</p>
