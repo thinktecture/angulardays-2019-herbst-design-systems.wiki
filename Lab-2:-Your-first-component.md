@@ -33,6 +33,13 @@ export class ButtonComponent implements OnInit {
 }
 ```
 
+Next, change the template of the component as follows:
+
+```diff
+- <p>button works!</p>
++ <button>{{ label }}</button>
+```
+
 To test if this property is accessible in Storybook, add the following code to your `src/app/button/button.stories.ts` file:
 
 ```diff
